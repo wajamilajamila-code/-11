@@ -1,0 +1,6 @@
+{
+  "name": "至链",
+  "description": "融入河南新乡工程学院‘崇德博学、求实创新’校训精神，结合豫北平原与太行生态景观，打造融校、企、农一体的高颜值 AI 视觉与区块链可信溯源防伪平台。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

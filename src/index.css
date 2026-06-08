@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;605&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-rainbow-green: #1C6B46;
+  --color-rainbow-green-hover: #134B30;
+  --color-rainbow-amber: #E28714;
+  --color-rainbow-bg: #FAF9F3;
+  --color-rainbow-card: #FFFFFF;
+  --color-rainbow-text: #221F1C;
+  --color-rainbow-coffee: #493D34;
+}
+
+/* Highly legible custom styles for Rainbow Planet Eco Traceability */
+.glow-green {
+  box-shadow: 0 4px 20px rgba(28, 107, 70, 0.08);
+}
+
+.glow-amber {
+  box-shadow: 0 4px 20px rgba(226, 135, 20, 0.08);
+}
+
+.glow-rainbow {
+  box-shadow: 0 10px 30px rgba(28, 107, 70, 0.1);
+}
+
+/* Dot grid representing structured agriculture farming fields */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(28, 107, 70, 0.06) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+}
+
+/* Beautiful organic card with soft rounded borders */
+.glass-panel {
+  background-color: #ffffff;
+  border: 1.5px solid #EAE6D9; /* Warm sand outline */
+  border-radius: 1.5rem; /* Large fully rounded organic corners */
+  box-shadow: 0 8px 24px rgba(73, 61, 52, 0.04);
+}
+
+/* Accent highlight card for important node operations */
+.glass-panel-deep {
+  background-color: #ffffff;
+  border: 2px solid #1C6B46; /* Strong forest green border */
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgba(28, 107, 70, 0.12);
+}
+
+/* High contrast, extremely legible input forms */
+.glass-input {
+  background-color: #ffffff;
+  color: #221F1C;
+  border: 1.5px solid #D2CAB7;
+  border-radius: 0.75rem;
+  font-weight: 500;
+}
+
+.glass-input:focus {
+  background-color: #ffffff;
+  border-color: #1C6B46;
+  box-shadow: 0 0 0 3.5px rgba(28, 107, 70, 0.15);
+  outline: none;
+}
+
+/* Delightful buttons in Rainbow Coop style */
+.glass-button {
+  background-color: #FAF9F3;
+  color: #493D34;
+  border: 1.5px solid #D2CAB7;
+  border-radius: 0.75rem;
+  box-shadow: 0 1.5px 2px rgba(0, 0, 0, 0.03);
+}
+
+.glass-button:hover:not(:disabled) {
+  background-color: #F3F1E7;
+  color: #1C6B46;
+  border-color: #1C6B46;
+}
+
+/* Highlighted gradient indicator */
+.rainbow-gradient-bar {
+  background: linear-gradient(90deg, #FF7B7B 0%, #FFB35C 20%, #FFE358 40%, #76E0A1 60%, #5CB4FF 80%, #C48EFC 100%);
+}
+
+/* Scrollbar customization */
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #D2CAB7;
+  border-radius: 3px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
